@@ -1,0 +1,55 @@
+# Catálogo de fuentes: qué documentos entran al asistente y quién puede leer cada uno.
+#
+# Regla de oro: lo que NO está en el catálogo NO se indexa ("denegar por defecto").
+# Así un borrador o un archivo confidencial que alguien deja en la carpeta no
+# aparece en las respuestas por accidente.
+#
+# Campos:
+#   ruta      ruta del archivo dentro de corpus/
+#   area      área dueña del documento (sirve para filtrar y para saber a quién derivar)
+#   grupos    grupos que pueden leerlo ("todos" = todo el personal)
+#   vigente   false = versión vieja: se guarda pero no se usa para responder
+documentos:
+  - ruta: rrhh/politica_vacaciones.md
+    area: rrhh
+    grupos: [todos]
+  - ruta: rrhh/licencias_especiales.docx
+    area: rrhh
+    grupos: [todos]
+  - ruta: rrhh/trabajo_hibrido.pdf
+    area: rrhh
+    grupos: [todos]
+  - ruta: rrhh/confidencial/bandas_salariales_2026.md
+    area: rrhh
+    grupos: [rrhh, gerencia]
+  - ruta: it/vpn_acceso_remoto.md
+    area: it
+    grupos: [todos]
+  - ruta: it/contrasenas_y_mfa.html
+    area: it
+    grupos: [todos]
+  - ruta: it/alta_baja_usuarios.md
+    area: it
+    grupos: [it]
+  - ruta: it/faq_impresoras.md
+    area: it
+    grupos: [todos]
+  - ruta: operaciones/despacho_mercaderia.pdf
+    area: operaciones
+    grupos: [operaciones, gerencia]
+  - ruta: operaciones/mercancias_peligrosas.docx
+    area: operaciones
+    grupos: [operaciones]
+  - ruta: comercial/politica_descuentos.md
+    area: comercial
+    grupos: [comercial, gerencia]
+  - ruta: finanzas/viaticos_2026.pdf
+    area: finanzas
+    grupos: [todos]
+  - ruta: finanzas/historico/viaticos_2025.md
+    area: finanzas
+    grupos: [todos]
+    vigente: false
+  - ruta: calidad/no_conformidades.md
+    area: calidad
+    grupos: [todos]

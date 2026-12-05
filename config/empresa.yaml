@@ -1,0 +1,28 @@
+# Configuración de la empresa cliente. Para otro cliente se cambia este archivo,
+# el corpus y el catálogo; el código queda igual.
+empresa:
+  nombre: Logística Ceibo S.A.
+  descripcion: empresa de logística y depósitos de Córdoba, Argentina (unas 350 personas)
+  nombre_asistente: Ceibo Responde
+
+# Grupos de acceso. Cada documento del catálogo dice qué grupos lo pueden leer.
+# Cada persona tiene uno o más grupos (en producción vienen del login corporativo).
+grupos:
+  todos: todo el personal
+  rrhh: Recursos Humanos
+  it: Sistemas
+  operaciones: Operaciones y depósitos
+  comercial: Ventas y atención comercial
+  finanzas: Administración y finanzas
+  gerencia: gerentes y dirección
+  admin: administradores del asistente (pueden reindexar)
+
+# A quién derivar cuando el asistente no encuentra la respuesta, según el tema.
+contactos:
+  rrhh: rrhh@ceibo.example — interno 210
+  it: mesa de ayuda, ayuda@ceibo.example — interno 300
+  operaciones: jefatura de depósito, interno 410
+  comercial: coordinación comercial, interno 520
+  finanzas: administración, interno 610
+  calidad: responsable de calidad, calidad@ceibo.example
+  general: rrhh@ceibo.example

@@ -1,0 +1,23 @@
+# Usuarios de prueba para la demo y los tests. En producción las personas y sus
+# grupos vienen del login corporativo (por ejemplo, Microsoft Entra ID).
+usuarios:
+  ana:
+    nombre: Ana Ferreyra
+    puesto: Analista de RRHH
+    grupos: [todos, rrhh]
+  bruno:
+    nombre: Bruno Paz
+    puesto: Supervisor de depósito
+    grupos: [todos, operaciones]
+  carla:
+    nombre: Carla Medina
+    puesto: Ejecutiva comercial
+    grupos: [todos, comercial]
+  diego:
+    nombre: Diego Luna
+    puesto: Soporte de Sistemas
+    grupos: [todos, it, admin]
+  elena:
+    nombre: Elena Sosa
+    puesto: Gerenta general
+    grupos: [todos, gerencia]
